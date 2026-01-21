@@ -1,0 +1,12 @@
+﻿@using Digimedia.Models;
+@model Project;
+<div class="d-flex justify-content-center" >
+    <div class="card" style="width: 18rem;">
+        <img src="~/images/@Model.Image" class="card-img-top" alt="@Model.Name">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Name</h5>
+            <p class="card-text">@Model.Description</p>
+            <a asp-area="Admin" asp-controller="Home" asp-action="Index" class="btn btn-primary">Main page</a>
+        </div>
+    </div>
+</div>
